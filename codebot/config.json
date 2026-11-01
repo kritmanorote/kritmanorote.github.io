@@ -1,0 +1,12 @@
+{
+  "_note": "Code Bot's remote settings, read by the app at launch (Remote.swift). Every field is optional; a missing one keeps the app's built-in default.",
+  "bannerAds": true,
+  "bannerAfterLevels": 3,
+  "appOpenAds": true,
+  "appOpenAfterLaunches": 3,
+  "appOpenGapHours": 4,
+  "rewardedClues": true,
+  "rewardedHints": true,
+  "proOffer": true,
+  "reviewAfterDays": 3
+}
