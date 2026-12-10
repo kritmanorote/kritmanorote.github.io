@@ -1,0 +1,16 @@
+{
+  "_note": "Lumen's remote settings, read by the game at launch (Remote.swift). Every field is optional; a missing one keeps the game's built-in default. Documented in the Lumen repo, AppStore/remote-config.md.",
+  "bannerAds": true,
+  "interstitialAds": true,
+  "interstitialEvery": 3,
+  "interstitialFromLevel": 6,
+  "interstitialGapSeconds": 90,
+  "appOpenAds": true,
+  "appOpenFromLaunch": 4,
+  "appOpenGapHours": 4,
+  "rewardedHint": true,
+  "rewardedSkip": true,
+  "rewardedStreakSave": true,
+  "reviewAfterDays": 3,
+  "reviewAfterSolved": 8
+}
