@@ -1,0 +1,12 @@
+{
+  "_note": "Number Factory's remote settings, read by the app at launch and on return (Remote.swift). Every field is optional; a missing one keeps the app's built-in default.",
+  "bannerAds": true,
+  "interstitialAds": true,
+  "interstitialAfterLevels": 5,
+  "interstitialEvery": 3,
+  "interstitialGapSeconds": 180,
+  "rewardedHints": true,
+  "premiumOnHintCard": true,
+  "reviewAfterDays": 2,
+  "reviewAfterLevels": 8
+}
