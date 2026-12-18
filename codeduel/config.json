@@ -1,0 +1,16 @@
+{
+  "_note": "Code Duel's remote settings, read by the app at launch (Remote.swift). Every field is optional; a missing one keeps the app's built-in default.",
+  "bannerAds": true,
+  "interstitialAds": true,
+  "gamesPerInterstitial": 2,
+  "interstitialGapSeconds": 180,
+  "interstitialAfterLaunches": 2,
+  "rewardedHints": true,
+  "hintsPerGame": 2,
+  "appOpenAds": true,
+  "appOpenAfterLaunches": 3,
+  "appOpenGapHours": 4,
+  "reviewAfterDays": 3,
+  "reviewAfterGames": 5,
+  "removeAdsOnResult": true
+}
